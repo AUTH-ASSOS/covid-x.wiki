@@ -1,0 +1,1 @@
+User model is the component that aggregates the data produced for each user from system interaction and monitoring on a daily basis. 
